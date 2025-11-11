@@ -1,0 +1,242 @@
+{
+  "project_info": {
+    "project_number": "816683556003",
+    "project_id": "my-practice-projects-cc873",
+    "storage_bucket": "my-practice-projects-cc873.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:816683556003:android:7f84513fbc457c967eb316",
+        "android_client_info": {
+          "package_name": "com.cporretydev.motoapp.motoapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "816683556003-acsu7osjkvd3pop9nrhvughudl8ndm9d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB439viRdVA8HcCUUu0R3lQgoS_kUvJ5Yo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "816683556003-acsu7osjkvd3pop9nrhvughudl8ndm9d.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "816683556003-1u988gnu9k8kieogjjl5lf5n2jsmhosb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.cporretydev.motoapp.motoapp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:816683556003:android:6bcb8bbc263acc897eb316",
+        "android_client_info": {
+          "package_name": "com.cporretydev.testingtutorial.testingtutorial"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "816683556003-acsu7osjkvd3pop9nrhvughudl8ndm9d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB439viRdVA8HcCUUu0R3lQgoS_kUvJ5Yo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "816683556003-acsu7osjkvd3pop9nrhvughudl8ndm9d.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "816683556003-1u988gnu9k8kieogjjl5lf5n2jsmhosb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.cporretydev.motoapp.motoapp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:816683556003:android:979df5dde1395bb97eb316",
+        "android_client_info": {
+          "package_name": "com.cristiandev.indrivermainui"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "816683556003-p743go21rsnf65eeveog0218g2tq11rk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cristiandev.indrivermainui",
+            "certificate_hash": "252b7ebea09ceca95e5289db5f7d8b41a0e7a69e"
+          }
+        },
+        {
+          "client_id": "816683556003-acsu7osjkvd3pop9nrhvughudl8ndm9d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB439viRdVA8HcCUUu0R3lQgoS_kUvJ5Yo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "816683556003-acsu7osjkvd3pop9nrhvughudl8ndm9d.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "816683556003-1u988gnu9k8kieogjjl5lf5n2jsmhosb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.cporretydev.motoapp.motoapp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:816683556003:android:a7f0a3800d91c0887eb316",
+        "android_client_info": {
+          "package_name": "com.cristiandev.spontaneousapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "816683556003-aire7n3rqlmlud76qvjfiild29f9m52a.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cristiandev.spontaneousapp",
+            "certificate_hash": "252b7ebea09ceca95e5289db5f7d8b41a0e7a69e"
+          }
+        },
+        {
+          "client_id": "816683556003-acsu7osjkvd3pop9nrhvughudl8ndm9d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB439viRdVA8HcCUUu0R3lQgoS_kUvJ5Yo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "816683556003-acsu7osjkvd3pop9nrhvughudl8ndm9d.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "816683556003-1u988gnu9k8kieogjjl5lf5n2jsmhosb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.cporretydev.motoapp.motoapp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:816683556003:android:337ce68dedfcbd497eb316",
+        "android_client_info": {
+          "package_name": "com.cristiandev.testingapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "816683556003-acsu7osjkvd3pop9nrhvughudl8ndm9d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB439viRdVA8HcCUUu0R3lQgoS_kUvJ5Yo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "816683556003-acsu7osjkvd3pop9nrhvughudl8ndm9d.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "816683556003-1u988gnu9k8kieogjjl5lf5n2jsmhosb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.cporretydev.motoapp.motoapp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:816683556003:android:1c71b5c4f28af65a7eb316",
+        "android_client_info": {
+          "package_name": "com.cristianporrety.usercreationapp.usercreation_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "816683556003-acsu7osjkvd3pop9nrhvughudl8ndm9d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB439viRdVA8HcCUUu0R3lQgoS_kUvJ5Yo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "816683556003-acsu7osjkvd3pop9nrhvughudl8ndm9d.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "816683556003-1u988gnu9k8kieogjjl5lf5n2jsmhosb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.cporretydev.motoapp.motoapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
